@@ -1,0 +1,7 @@
+[project]
+name = "fastapi-clean-arch-auth-uv"
+version = "0.1.0"
+description = "FastAPI uv project with basic auth user management using Clean Architecture"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
